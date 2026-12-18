@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "name": "Flight 104 bags",
+      "bags": 86,
+      "distance_m": 1400,
+      "speed_kmh": 18,
+      "deadline_min": 22
+    },
+    {
+      "name": "Tow stand 12",
+      "bags": 0,
+      "distance_m": 900,
+      "speed_kmh": 8,
+      "deadline_min": 15
+    },
+    {
+      "name": "Flight 220 bags",
+      "bags": 140,
+      "distance_m": 2100,
+      "speed_kmh": 16,
+      "deadline_min": 24
+    },
+    {
+      "name": "Guidance gate 7",
+      "bags": 0,
+      "distance_m": 600,
+      "speed_kmh": 12,
+      "deadline_min": 10
+    },
+    {
+      "name": "Flight 318 bags",
+      "bags": 64,
+      "distance_m": 1800,
+      "speed_kmh": 20,
+      "deadline_min": 16
+    }
+  ]
+}
