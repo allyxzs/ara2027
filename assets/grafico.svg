@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 284" font-family="sans-serif">
+<rect width="720" height="284" fill="#0b1020"/>
+<text x="24" y="34" fill="#e8eefc" font-size="19" font-weight="bold">ARA 2027 — score by item</text>
+<text x="24" y="72" fill="#a8b6d4" font-size="14">Flight 104 bags</text>
+<rect x="210" y="56" width="331.8" height="20" rx="6" fill="#2dd4bf"/>
+<text x="549.8" y="72" fill="#e8eefc" font-size="14">79.0</text>
+<text x="24" y="116" fill="#a8b6d4" font-size="14">Tow stand 12</text>
+<rect x="210" y="100" width="397.9" height="20" rx="6" fill="#2dd4bf"/>
+<text x="616.0" y="116" fill="#e8eefc" font-size="14">94.8</text>
+<text x="24" y="160" fill="#a8b6d4" font-size="14">Flight 220 bags</text>
+<rect x="210" y="144" width="147.0" height="20" rx="6" fill="#2dd4bf"/>
+<text x="365.0" y="160" fill="#e8eefc" font-size="14">35.0</text>
+<text x="24" y="204" fill="#a8b6d4" font-size="14">Guidance gate 7</text>
+<rect x="210" y="188" width="382.2" height="20" rx="6" fill="#2dd4bf"/>
+<text x="600.2" y="204" fill="#e8eefc" font-size="14">91.0</text>
+<text x="24" y="248" fill="#a8b6d4" font-size="14">Flight 318 bags</text>
+<rect x="210" y="232" width="293.2" height="20" rx="6" fill="#2dd4bf"/>
+<text x="511.2" y="248" fill="#e8eefc" font-size="14">69.8</text>
+</svg>
