@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Tests, demo and chart
+        run: |
+          chmod +x bin/ara2027
+          cargo test
+          cargo build --release
+          ./bin/ara2027 demo
+          ./bin/ara2027 plan exemplo/tasks.json
+          ./bin/ara2027 grafico /tmp/ara2027-grafico.svg
+          diff assets/grafico.svg /tmp/ara2027-grafico.svg
